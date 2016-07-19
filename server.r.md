@@ -1,5 +1,4 @@
 library(shiny)
-#library(ggplot2)
 
 countToTpm <- function(counts, effLen)
 {
@@ -50,8 +49,6 @@ shinyServer(function(input, output) {
    datasetInput <- reactive({
     
     inFile <- input$file1
-    #print(input)
-    #print(input$header)
     print(input$sep)
     print(input$file1$name)
 
